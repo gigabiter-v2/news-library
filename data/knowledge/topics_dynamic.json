@@ -142,5 +142,29 @@
     "category": "discovery",
     "title": "インジケータ市場の寡占構造：特定メーカーへの依存リスクと、病院購買部門が直面する価格交渉の壁",
     "kind": "explanation"
+  },
+  {
+    "id": "extra_hospital_a38e4e163255",
+    "category": "hospital",
+    "title": "医療廃棄物の資源化：滅菌不織布（ブルーラップ）のリサイクルスキームと受託企業の環境コスト",
+    "kind": "explanation"
+  },
+  {
+    "id": "extra_hospital_f6f4c774dd8c",
+    "category": "hospital",
+    "title": "特定技能制度と中材の外国人材：受託会社が直面する言語の壁と安全教育のコスト管理",
+    "kind": "explanation"
+  },
+  {
+    "id": "extra_hospital_afde30652a04",
+    "category": "hospital",
+    "title": "預託品（ローンセット）の管理リスク：メーカー所有器械の滅菌不備における病院と企業の法的責任",
+    "kind": "explanation"
+  },
+  {
+    "id": "extra_hospital_5cf4350325f6",
+    "category": "hospital",
+    "title": "病院建築の動線設計と生産性：中材のゾーニングが受託スタッフの歩行距離と作業効率をどう変えるか",
+    "kind": "explanation"
   }
 ]

@@ -1,0 +1,313 @@
+{
+  "topic": "extra_biography_622065f48055",
+  "title": "フランク＆リリアン・ギルブレス夫妻：動作研究の祖が変えた「手術室の器械受け渡し」と作業標準化",
+  "at": "2026-11-30T12:16:43.321891+09:00",
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://kotobank.jp/word/%E7%A7%91%E5%AD%A6%E7%9A%84%E7%AE%A1%E7%90%86%E6%B3%95-43336",
+      "title": "科学的管理法(カガクテキカンリホウ)とは？ 意味や使い方 - コトバンク",
+      "tier": 1,
+      "chars": 6929,
+      "head": "F.W.テーラーを始祖とする工場管理の方法。狭義には，テーラーが提唱した工場労働の時間研究time studyによる標準時間と作業量の設定，職能別職長制度に，ギルブレスFrank Bunker Gilbreth（1868-1924）が開発した作業方法の研究（動作研究motion study）による作業簡素化・標準化を加"
+    },
+    {
+      "id": "S2",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%83%AA%E3%82%A2%E3%83%B3%E3%83%BB%E3%82%AE%E3%83%AB%E3%83%96%E3%83%AC%E3%82%B9",
+      "title": "リリアン・ギルブレス - Wikipedia",
+      "tier": 3,
+      "chars": 1194,
+      "head": "リリアン・エブリン・モラー・ギルブレス（英語: Lillian Evelyn Moller Gilbreth、1878年5月24日 - 1972年1月2日）は、アメリカ人の心理学者、技術者、コンサルタントである。夫のフランク・ギルブレスとともに作業研究を開拓した。 【生涯】 カリフォルニア州オークランド出身。1954年"
+    },
+    {
+      "id": "S3",
+      "url": "https://ja.wikipedia.org/wiki/%E7%A7%91%E5%AD%A6%E7%9A%84%E7%AE%A1%E7%90%86%E6%B3%95",
+      "title": "科学的管理法 - Wikipedia",
+      "tier": 3,
+      "chars": 4890,
+      "head": "科学的管理法（かがくてきかんりほう、英: Scientific management）は「労働の科学とその管理」を用いたマネジメント手法である。テイラー・システムとも呼ばれる。 【概要】科学的管理法が提唱される頃（20世紀初頭）のアメリカでは、生産規模の増大に合わせて「職人への現場業務委任とマネージャーによるイニシアテ"
+    }
+  ],
+  "facts": [
+    {
+      "id": "F1",
+      "claim": "フランク・ギルブレス（1868-1924）は、作業方法の研究である動作研究を開発したアメリカの人物である。",
+      "source_id": "S1",
+      "evidence_excerpt": "ギルブレスFrank Bunker Gilbreth（1868-1924）が開発した作業方法の研究（動作研究motion study）による作業簡素化・標準化"
+    },
+    {
+      "id": "F2",
+      "claim": "工程分析や高速度カメラによる微動作分析はギルブレス夫妻に端を発する。",
+      "source_id": "S1",
+      "evidence_excerpt": "工程分析，高速度カメラによる微動作分析，動作を18の基本動作要素に分解し記号化したサーブリッグtherblig（ギルブレスのつづりの逆）表示法，さらに動作の基本としての疲労の研究などはギルブレス夫妻に端を発する。"
+    },
+    {
+      "id": "F3",
+      "claim": "動作を18の基本動作要素に分解し記号化したサーブリッグ表示法はギルブレス夫妻に端を発する。",
+      "source_id": "S1",
+      "evidence_excerpt": "動作を18の基本動作要素に分解し記号化したサーブリッグtherblig（ギルブレスのつづりの逆）表示法，さらに動作の基本としての疲労の研究などはギルブレス夫妻に端を発する。"
+    },
+    {
+      "id": "F4",
+      "claim": "動作の基本としての疲労の研究はギルブレス夫妻に端を発する。",
+      "source_id": "S1",
+      "evidence_excerpt": "さらに動作の基本としての疲労の研究などはギルブレス夫妻に端を発する。"
+    },
+    {
+      "id": "F5",
+      "claim": "テーラーの信頼すべき信奉者であるF・B・ギルブレスによって動作研究は本格的に展開された。",
+      "source_id": "S1",
+      "evidence_excerpt": "このような動作研究は、テーラー自身よりも、彼の信奉者であるF・B・ギルブレス（1868―1924）によって本格的に展開された。"
+    },
+    {
+      "id": "F6",
+      "claim": "テーラーの提唱する科学的管理法の手法は、同時代の能率技師であったF.B.ギルブレスやその後継者によって生産工学的な管理技法に展開されていった。",
+      "source_id": "S1",
+      "evidence_excerpt": "F.B.ギルブレスやその後継者によって生産工学的な管理技法に展開されていった。"
+    },
+    {
+      "id": "F7",
+      "claim": "リリアン・エブリン・モラー・ギルブレスは1878年5月24日に生まれ、1972年1月2日に亡くなったアメリカ人の心理学者、技術者、コンサルタントである。",
+      "source_id": "S2",
+      "evidence_excerpt": "リリアン・エブリン・モラー・ギルブレス（英語: Lillian Evelyn Moller Gilbreth、1878年5月24日 - 1972年1月2日）は、アメリカ人の心理学者、技術者、コンサルタントである。"
+    },
+    {
+      "id": "F8",
+      "claim": "リリアン・ギルブレスは夫のフランク・ギルブレスとともに作業研究を開拓した。",
+      "source_id": "S2",
+      "evidence_excerpt": "夫のフランク・ギルブレスとともに作業研究を開拓した。"
+    },
+    {
+      "id": "F9",
+      "claim": "リリアン・ギルブレスはカリフォルニア州オークランド出身である。",
+      "source_id": "S2",
+      "evidence_excerpt": "カリフォルニア州オークランド出身。"
+    },
+    {
+      "id": "F10",
+      "claim": "リリアン・ギルブレスは1954年にワシントン賞を受賞した。",
+      "source_id": "S2",
+      "evidence_excerpt": "1954年ワシントン賞受賞。"
+    },
+    {
+      "id": "F11",
+      "claim": "科学的管理法はテイラーが20世紀初頭に提唱し、ガント、ギルブレスらによって発展した。",
+      "source_id": "S3",
+      "evidence_excerpt": "科学的管理法はテイラーが20世紀初頭に提唱し、ガント、ギルブレスらによって発展する中で"
+    },
+    {
+      "id": "F12",
+      "claim": "テイラーと親交のあったギルブレス夫妻は、個々の動作を観察・分析し、作業目的に照らして無駄な動作を排除し、最適な動作を追求する動作研究を成立させた。",
+      "source_id": "S3",
+      "evidence_excerpt": "テイラーと親交のあったギルブレス夫妻(フランク・ギルブレスとリリアン・ギルブレス)は、個々の動作を観察・分析し、作業目的に照らして無駄な動作を排除し、最適な動作を追求する「動作研究」を成立させた。"
+    },
+    {
+      "id": "F13",
+      "claim": "ギルブレス夫妻は動作研究を重視し、これによって最適化された動作に基づいて時間研究を行うべきであると主張した。",
+      "source_id": "S3",
+      "evidence_excerpt": "また、動作研究を重視し、これによって最適化された動作に基づいて時間研究を行うべきであると主張した。"
+    },
+    {
+      "id": "F14",
+      "claim": "リリアン・ギルブレスとフランク・B・ギルブレスの共著として『A Primer of Scientific Management』が1912年に出版された。",
+      "source_id": "S2",
+      "evidence_excerpt": "A Primer of Scientific Management (1912), co-authored with Frank B. Gilbreth"
+    },
+    {
+      "id": "F15",
+      "claim": "リリアン・ギルブレスの著書として『The Psychology of Management: the Function of the Mind in Determining, Teaching and Installing Methods of Least Waste』が1914年に出版された。",
+      "source_id": "S2",
+      "evidence_excerpt": "The Psychology of Management: the Function of the Mind in Determining, Teaching and Installing Methods of Least Waste (1914)"
+    },
+    {
+      "id": "F16",
+      "claim": "フランク・B・ギルブレスとリリアン・ギルブレスの共著として『Motion Models』が1915年に出版された。",
+      "source_id": "S2",
+      "evidence_excerpt": "Motion Models (1915) with Frank B. Gilbreth"
+    },
+    {
+      "id": "F17",
+      "claim": "フランク・B・ギルブレスとリリアン・ギルブレスの共著として『Applied Motion Study; A collection of papers on the efficient method to industrial preparedness.』が1917年に出版された。",
+      "source_id": "S2",
+      "evidence_excerpt": "Applied Motion Study; A collection of papers on the efficient method to industrial preparedness. (1917) with Frank B. Gilbreth"
+    },
+    {
+      "id": "F18",
+      "claim": "フランク・B・ギルブレスとリリアン・ギルブレスの共著として『Fatigue Study: The Elimination of Humanity's Greatest Unnecessary Waste; a First Step in Motion Study』が1916年に出版された。",
+      "source_id": "S2",
+      "evidence_excerpt": "Fatigue Study: The Elimination of Humanity's Greatest Unnecessary Waste; a First Step in Motion Study] (1916) with Frank B. Gilbreth"
+    },
+    {
+      "id": "F19",
+      "claim": "フランク・B・ギルブレスとリリアン・ギルブレスの共著として『Motion Study for the Handicapped』が1920年に出版された。",
+      "source_id": "S2",
+      "evidence_excerpt": "Motion Study for the Handicapped (1920) with Frank B. Gilbreth"
+    },
+    {
+      "id": "F20",
+      "claim": "リリアン・ギルブレスの著書として『The Quest of the One Best Way: A Sketch of the Life of Frank Bunker Gilbreth』が1925年に出版された。",
+      "source_id": "S2",
+      "evidence_excerpt": "The Quest of the One Best Way: A Sketch of the Life of Frank Bunker Gilbreth (1925)"
+    },
+    {
+      "id": "F21",
+      "claim": "リリアン・ギルブレスの著書として『The Home-maker and Her Job』が1927年に出版された。",
+      "source_id": "S2",
+      "evidence_excerpt": "The Home-maker and Her Job (1927)"
+    },
+    {
+      "id": "F22",
+      "claim": "リリアン・ギルブレスの著書として『Living With Our Children』が1928年に出版された。",
+      "source_id": "S2",
+      "evidence_excerpt": "Living With Our Children (1928)"
+    },
+    {
+      "id": "F23",
+      "claim": "エドナ・ヨーストとの共著によるリリアン・ギルブレスの著書『Normal Lives for the Disabled』が1948年に出版された。",
+      "source_id": "S2",
+      "evidence_excerpt": "Normal Lives for the Disabled (1948), with Edna Yost"
+    },
+    {
+      "id": "F24",
+      "claim": "アリス・ライス・クックとの共著によるリリアン・ギルブレスの著書『The Foreman in Manpower Management』が1947年に出版された。",
+      "source_id": "S2",
+      "evidence_excerpt": "The Foreman in Manpower Management (1947), with Alice Rice Cook"
+    },
+    {
+      "id": "F25",
+      "claim": "オルファ・メイ・トーマスおよびエレノア・クライマーとの共著によるリリアン・ギルブレスの著書『Management in the Home: Happier Living Through Saving Time and Energy』が1954年に出版された。",
+      "source_id": "S2",
+      "evidence_excerpt": "Management in the Home: Happier Living Through Saving Time and Energy (1954), with Orpha Mae Thomas and Eleanor Clymer"
+    },
+    {
+      "id": "F26",
+      "claim": "リリアン・ギルブレスの自伝的著書『As I Remember: An Autobiography』は1998年に死後出版された。",
+      "source_id": "S2",
+      "evidence_excerpt": "As I Remember: An Autobiography (1998), published posthumously"
+    }
+  ],
+  "audit_counts": {
+    "supported": 26,
+    "insufficient": 0,
+    "contradicted": 0
+  },
+  "audit_removed": [],
+  "audit_kept": [
+    {
+      "id": "F1",
+      "corroborated_by": []
+    },
+    {
+      "id": "F2",
+      "corroborated_by": []
+    },
+    {
+      "id": "F3",
+      "corroborated_by": []
+    },
+    {
+      "id": "F4",
+      "corroborated_by": []
+    },
+    {
+      "id": "F5",
+      "corroborated_by": []
+    },
+    {
+      "id": "F6",
+      "corroborated_by": []
+    },
+    {
+      "id": "F7",
+      "corroborated_by": []
+    },
+    {
+      "id": "F8",
+      "corroborated_by": [
+        "S3"
+      ]
+    },
+    {
+      "id": "F9",
+      "corroborated_by": []
+    },
+    {
+      "id": "F10",
+      "corroborated_by": []
+    },
+    {
+      "id": "F11",
+      "corroborated_by": []
+    },
+    {
+      "id": "F12",
+      "corroborated_by": []
+    },
+    {
+      "id": "F13",
+      "corroborated_by": []
+    },
+    {
+      "id": "F14",
+      "corroborated_by": []
+    },
+    {
+      "id": "F15",
+      "corroborated_by": []
+    },
+    {
+      "id": "F16",
+      "corroborated_by": []
+    },
+    {
+      "id": "F17",
+      "corroborated_by": []
+    },
+    {
+      "id": "F18",
+      "corroborated_by": []
+    },
+    {
+      "id": "F19",
+      "corroborated_by": []
+    },
+    {
+      "id": "F20",
+      "corroborated_by": []
+    },
+    {
+      "id": "F21",
+      "corroborated_by": []
+    },
+    {
+      "id": "F22",
+      "corroborated_by": []
+    },
+    {
+      "id": "F23",
+      "corroborated_by": []
+    },
+    {
+      "id": "F24",
+      "corroborated_by": []
+    },
+    {
+      "id": "F25",
+      "corroborated_by": []
+    },
+    {
+      "id": "F26",
+      "corroborated_by": []
+    }
+  ],
+  "article_issues": [
+    [
+      "「フランクとリリアン・ギルブレスは、いかにして個々の動作を観察・分析し、無駄な動作を排除して作業研究を開拓したのだろうか。」: 事実カードに「動作研究の祖」という表現や、本稿で歩みをたどるという構成上の主張は含まれていない。"
+    ],
+    [
+      "「「フランク＆リリアン・ギルブレス夫妻：動作研究の祖が変えた「手術室の器械受け渡し」と作業標準化」について、資料で確認でき」: 事実カードに「手術室の器械受け渡し」に関する記述が存在せず、根拠のない具体的事実を冒頭に含んでいるため。"
+    ]
+  ],
+  "result": "queued",
+  "article_chars": 2007
+}
