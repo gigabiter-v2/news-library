@@ -366,5 +366,21 @@
     "title": "フランク＆リリアン・ギルブレス夫妻の動作研究と作業標準化の歩み",
     "uid": "urn:uuid:e7868f1d-7d97-5b16-b14e-84e7f94533c5",
     "filename": "0000_X4_20261130_extra_biography_622065f48055.epub"
+  },
+  {
+    "date": "2026-12-01",
+    "timestamp": "2026-12-01T19:20:37.483579+09:00",
+    "topic_id": "extra_business_d051ddeb212e",
+    "title": "医療事故と受託経営における賠償リスク：法的根拠と組織的対応の構造",
+    "uid": "urn:uuid:bff07bd4-b709-5773-9852-aa1cd69c0c55",
+    "filename": "0000_X4_20261201_extra_business_d051ddeb212e.epub"
+  },
+  {
+    "date": "2026-12-01",
+    "timestamp": "2026-12-01T19:20:37.663669+09:00",
+    "topic_id": "extra_cases_ecaf71af4606",
+    "title": "「ピッキングミス」の認知心理学：手術器械のセット組みにおけるヒューマンエラーを防ぐ人間工学の視点",
+    "uid": "urn:uuid:95db9f03-56b9-51a1-b8df-61f2dca7f126",
+    "filename": "0000_X4_20261201_extra_cases_ecaf71af4606.epub"
   }
 ]
