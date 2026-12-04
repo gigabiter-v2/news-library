@@ -166,5 +166,29 @@
     "category": "hospital",
     "title": "病院建築の動線設計と生産性：中材のゾーニングが受託スタッフの歩行距離と作業効率をどう変えるか",
     "kind": "explanation"
+  },
+  {
+    "id": "extra_outsourcing_80cecf6ebc51",
+    "category": "outsourcing",
+    "title": "「潜熱」の経済学：飽和蒸気の物理特性が受託企業のボイラー燃料費と利益率を左右する理由",
+    "kind": "explanation"
+  },
+  {
+    "id": "extra_outsourcing_8b0e47e98580",
+    "category": "outsourcing",
+    "title": "残留タンパク検知の「信号検出理論」：目視点検の限界を科学し、受託現場の品質保証を再定義する",
+    "kind": "explanation"
+  },
+  {
+    "id": "extra_outsourcing_67e2c3438b68",
+    "category": "outsourcing",
+    "title": "タイベックの独占と滅菌包装の地政学：素材メーカーの特許戦略が受託企業の調達コストに及ぼす構造的制約",
+    "kind": "explanation"
+  },
+  {
+    "id": "extra_outsourcing_b0d679ccc168",
+    "category": "outsourcing",
+    "title": "プリオン病対策のコスト・ベネフィット：高度な不活化プロトコルが受託契約の「リスクプレミアム」に与える影響",
+    "kind": "explanation"
   }
 ]
