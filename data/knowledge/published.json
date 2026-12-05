@@ -398,5 +398,21 @@
     "title": "CSSDにおける「影の労働」：手術室での一次洗浄（ポイントオブケア）の徹底が受託側の労務コストをどう変えるか",
     "uid": "urn:uuid:939cf15f-ff4a-5e01-980e-29a366bf5766",
     "filename": "0000_X4_20261204_extra_discovery_eb0df160caa1.epub"
+  },
+  {
+    "date": "2026-12-05",
+    "timestamp": "2026-12-05T12:03:27.245909+09:00",
+    "topic_id": "mgmt_5s",
+    "title": "5Sの考え方：現場を整えると何が変わるのか",
+    "uid": "urn:uuid:ce37264a-b062-5b34-ab5a-08f2304ef765",
+    "filename": "0000_X4_20261205_mgmt_5s.epub"
+  },
+  {
+    "date": "2026-12-05",
+    "timestamp": "2026-12-05T12:03:27.408446+09:00",
+    "topic_id": "mgmt_heinrich",
+    "title": "ハインリッヒの法則とヒヤリ・ハット：安全管理の考え方と注意点",
+    "uid": "urn:uuid:b0170494-0c55-5ef1-85a2-52fbbd26d1f9",
+    "filename": "0000_X4_20261205_mgmt_heinrich.epub"
   }
 ]

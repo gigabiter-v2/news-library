@@ -190,5 +190,29 @@
     "category": "outsourcing",
     "title": "プリオン病対策のコスト・ベネフィット：高度な不活化プロトコルが受託契約の「リスクプレミアム」に与える影響",
     "kind": "explanation"
+  },
+  {
+    "id": "extra_cases_f95284f1e101",
+    "category": "cases",
+    "title": "ジョンソン・エンド・ジョンソンと「タイレノール事件」：迅速な製品回収と改ざん防止包装の標準化",
+    "kind": "story"
+  },
+  {
+    "id": "extra_cases_0ec1305de468",
+    "category": "cases",
+    "title": "サラヤの創業と薬用手洗い石鹸液：戦後日本の感染症対策から生まれた衛生ビジネス",
+    "kind": "story"
+  },
+  {
+    "id": "extra_cases_4b849c0f2a02",
+    "category": "cases",
+    "title": "テルモと国産ディスポーザブル注射器：再滅菌による院内感染リスクを打破した産業史",
+    "kind": "story"
+  },
+  {
+    "id": "extra_cases_e6912d08d5aa",
+    "category": "cases",
+    "title": "ジョン・スノウと1854年ロンドン・コレラ流行：地図と統計で感染源を断った近代疫学の黎明",
+    "kind": "story"
   }
 ]
