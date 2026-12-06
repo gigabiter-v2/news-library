@@ -414,5 +414,21 @@
     "title": "ハインリッヒの法則とヒヤリ・ハット：安全管理の考え方と注意点",
     "uid": "urn:uuid:b0170494-0c55-5ef1-85a2-52fbbd26d1f9",
     "filename": "0000_X4_20261205_mgmt_heinrich.epub"
+  },
+  {
+    "date": "2026-12-06",
+    "timestamp": "2026-12-06T11:47:50.794851+09:00",
+    "topic_id": "extra_discovery_839cf832104b",
+    "title": "医療材料の基礎と滅菌・消毒に関する諸規格の動向",
+    "uid": "urn:uuid:12c10c54-8bed-5fa4-91b9-b35c1ee88ba4",
+    "filename": "0000_X4_20261206_extra_discovery_839cf832104b.epub"
+  },
+  {
+    "date": "2026-12-06",
+    "timestamp": "2026-12-06T11:47:50.959322+09:00",
+    "topic_id": "extra_cases_4363571fcf69",
+    "title": "滅菌バリデーションの国際標準と技術的要件：ISO規格と各種滅菌手法の構造的理解",
+    "uid": "urn:uuid:4d8d0852-fc05-52df-a005-59ee068bd7a3",
+    "filename": "0000_X4_20261206_extra_cases_4363571fcf69.epub"
   }
 ]
