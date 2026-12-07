@@ -214,5 +214,29 @@
     "category": "cases",
     "title": "ジョン・スノウと1854年ロンドン・コレラ流行：地図と統計で感染源を断った近代疫学の黎明",
     "kind": "story"
+  },
+  {
+    "id": "extra_discovery_dbb3537c1f8b",
+    "category": "discovery",
+    "title": "「ブルウィップ効果」と手術室の需要変動：中材受託現場の過剰在庫と人員配置を狂わせる情報の歪み",
+    "kind": "explanation"
+  },
+  {
+    "id": "extra_discovery_b18477856a63",
+    "category": "discovery",
+    "title": "手術遅延の「機会損失」を計算する：器械不備が病院経営に与える財務的インパクトと受託側のSLA設計",
+    "kind": "explanation"
+  },
+  {
+    "id": "extra_discovery_689073ded395",
+    "category": "discovery",
+    "title": "「活動基準原価計算（ABC）」による滅菌コストの可視化：一律単価契約が隠蔽する高難易度器材の赤字構造",
+    "kind": "explanation"
+  },
+  {
+    "id": "extra_discovery_ae33a3a6970b",
+    "category": "discovery",
+    "title": "委託契約における「モラル・ハザード」の防止：器材の雑な扱いを防ぐインセンティブ設計と資産保全の実務",
+    "kind": "explanation"
   }
 ]
