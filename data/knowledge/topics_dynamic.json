@@ -238,5 +238,29 @@
     "category": "discovery",
     "title": "委託契約における「モラル・ハザード」の防止：器材の雑な扱いを防ぐインセンティブ設計と資産保全の実務",
     "kind": "explanation"
+  },
+  {
+    "id": "extra_business_42ac42a7bf7d",
+    "category": "business",
+    "title": "「インソーシング（内製回帰）」の財務判断：中材外注化の失敗事例から学ぶノウハウ喪失リスクと再直営化のコスト",
+    "kind": "explanation"
+  },
+  {
+    "id": "extra_business_a6cf32aeffd7",
+    "category": "business",
+    "title": "滅菌装置の「プリンタ・インクモデル」：専用カートリッジ抱き合わせ販売と受託企業が直面する消耗品調達の制約",
+    "kind": "explanation"
+  },
+  {
+    "id": "extra_business_ff1c0d95e4ab",
+    "category": "business",
+    "title": "「SMED（シングル段取り）」による手術室と中材の同期化：ケースカート供給における段取り時間短縮と受託現場の平準化",
+    "kind": "explanation"
+  },
+  {
+    "id": "extra_business_503874aa310b",
+    "category": "business",
+    "title": "「UHF帯RFID」による手術器械個体管理の投資対効果（ROI）：紛失防止メリットとシステム導入費用をめぐる病院・受託側の負担境界",
+    "kind": "explanation"
   }
 ]

@@ -446,5 +446,21 @@
     "title": "医療現場における滅菌工程の基準と各種滅菌手法の特性",
     "uid": "urn:uuid:514b9a5f-345b-572d-9a7b-bcf16b0566e6",
     "filename": "0000_X4_20261207_extra_outsourcing_d73184a9fc78.epub"
+  },
+  {
+    "date": "2026-12-08",
+    "timestamp": "2026-12-08T16:41:00.537884+09:00",
+    "topic_id": "extra_biography_96375aa28d92",
+    "title": "ウォルター・シューハート：「管理図」の発明と品質のバラツキを科学した統計的プロセス管理の原点",
+    "uid": "urn:uuid:33d5c968-f077-5553-905b-239b339808d4",
+    "filename": "0000_X4_20261208_extra_biography_96375aa28d92.epub"
+  },
+  {
+    "date": "2026-12-08",
+    "timestamp": "2026-12-08T16:41:00.715890+09:00",
+    "topic_id": "extra_business_36f4a4720893",
+    "title": "医療器材の滅菌・消毒と消耗品の管理：安全性を支える技術と規制の体系",
+    "uid": "urn:uuid:64761643-32eb-5bdb-9817-29721ae08f32",
+    "filename": "0000_X4_20261208_extra_business_36f4a4720893.epub"
   }
 ]
