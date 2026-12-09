@@ -462,5 +462,21 @@
     "title": "医療器材の滅菌・消毒と消耗品の管理：安全性を支える技術と規制の体系",
     "uid": "urn:uuid:64761643-32eb-5bdb-9817-29721ae08f32",
     "filename": "0000_X4_20261208_extra_business_36f4a4720893.epub"
+  },
+  {
+    "date": "2026-12-09",
+    "timestamp": "2026-12-09T15:18:56.271377+09:00",
+    "topic_id": "extra_business_a6cf32aeffd7",
+    "title": "滅菌装置と消耗品供給をめぐる取引関係および滅菌処理の技術的基準",
+    "uid": "urn:uuid:497837c6-6efc-5827-a2f8-273b8ec9e3b6",
+    "filename": "0000_X4_20261209_extra_business_a6cf32aeffd7.epub"
+  },
+  {
+    "date": "2026-12-09",
+    "timestamp": "2026-12-09T15:18:56.370560+09:00",
+    "topic_id": "extra_outsourcing_80cecf6ebc51",
+    "title": "潜熱とボイラー運用の物理的特性および管理体制の構造",
+    "uid": "urn:uuid:f02c273f-e76f-5a79-a3c7-ed3d7231a80b",
+    "filename": "0000_X4_20261209_extra_outsourcing_80cecf6ebc51.epub"
   }
 ]
