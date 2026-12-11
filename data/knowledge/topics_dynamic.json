@@ -262,5 +262,29 @@
     "category": "business",
     "title": "「UHF帯RFID」による手術器械個体管理の投資対効果（ROI）：紛失防止メリットとシステム導入費用をめぐる病院・受託側の負担境界",
     "kind": "explanation"
+  },
+  {
+    "id": "extra_management_911bf5251bdc",
+    "category": "management",
+    "title": "「ボイラー添加剤」のジレンマ：施設管理部門の防錆対策が招く鋼製小物の変色と受託側の品質責任",
+    "kind": "explanation"
+  },
+  {
+    "id": "extra_management_040e53e8295b",
+    "category": "management",
+    "title": "滅菌装置更新の「リアル・オプション」：不確実な手術件数下での設備投資タイミングと受託契約の期間設計",
+    "kind": "explanation"
+  },
+  {
+    "id": "extra_management_acc3e0f83faa",
+    "category": "management",
+    "title": "「逸脱の正常化」と中材の安全文化：チェックリストが形骸化する組織心理的メカニズムと受託現場の監査実務",
+    "kind": "explanation"
+  },
+  {
+    "id": "extra_management_95adcccac8da",
+    "category": "management",
+    "title": "「地政学リスク」と中材のサプライチェーン：紅海危機が露呈させた使い捨て器材の脆弱性と受託企業の調達BCP",
+    "kind": "story"
   }
 ]
