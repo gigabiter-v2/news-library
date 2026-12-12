@@ -486,5 +486,21 @@
     "title": "品質保証の体系的展開と信号検出理論による判断分析",
     "uid": "urn:uuid:a4f7738b-ff9a-5572-8f91-5db1f2cf968d",
     "filename": "0000_X4_20261210_extra_outsourcing_8b0e47e98580.epub"
+  },
+  {
+    "date": "2026-12-12",
+    "timestamp": "2026-12-12T20:33:51.767309+09:00",
+    "topic_id": "extra_discovery_dbb3537c1f8b",
+    "title": "サプライチェーンにおける在庫管理の仕組みとRFID技術の特性",
+    "uid": "urn:uuid:61a4ae12-4cc6-5aca-bf22-b8b2731b0675",
+    "filename": "0000_X4_20261212_extra_discovery_dbb3537c1f8b.epub"
+  },
+  {
+    "date": "2026-12-12",
+    "timestamp": "2026-12-12T20:33:51.994399+09:00",
+    "topic_id": "extra_hospital_afde30652a04",
+    "title": "医療機器の滅菌管理基準と各種滅菌手法の特性",
+    "uid": "urn:uuid:2b8b2e9b-cb3c-515a-9bd0-4ffd23d237cd",
+    "filename": "0000_X4_20261212_extra_hospital_afde30652a04.epub"
   }
 ]
