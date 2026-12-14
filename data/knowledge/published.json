@@ -510,5 +510,21 @@
     "title": "手術環境の設備管理と滅菌手法における基準および機会費用の構造",
     "uid": "urn:uuid:7091ddbb-e437-5e2e-8841-748f813af86a",
     "filename": "0000_X4_20261213_extra_discovery_b18477856a63.epub"
+  },
+  {
+    "date": "2026-12-14",
+    "timestamp": "2026-12-14T19:07:40.393947+09:00",
+    "topic_id": "extra_hospital_810f4f848189",
+    "title": "ベンダーロックインと洗浄・滅菌業務における調達制約および独占禁止法による規制",
+    "uid": "urn:uuid:3a4e8cef-8481-5cbd-9625-dd5e427b14eb",
+    "filename": "0000_X4_20261214_extra_hospital_810f4f848189.epub"
+  },
+  {
+    "date": "2026-12-14",
+    "timestamp": "2026-12-14T19:07:40.507813+09:00",
+    "topic_id": "extra_business_ff1c0d95e4ab",
+    "title": "「SMED（シングル段取り）」による手術室と中材の同期化：ケースカート供給における段取り時間短縮と受託現場の平準化",
+    "uid": "urn:uuid:9092a6bf-84f8-53af-80cc-d619dd12d011",
+    "filename": "0000_X4_20261214_extra_business_ff1c0d95e4ab.epub"
   }
 ]

@@ -286,5 +286,53 @@
     "category": "management",
     "title": "「地政学リスク」と中材のサプライチェーン：紅海危機が露呈させた使い捨て器材の脆弱性と受託企業の調達BCP",
     "kind": "story"
+  },
+  {
+    "id": "extra_hospital_810f4f848189",
+    "category": "hospital",
+    "title": "「ベンダーロックイン」と洗浄剤の指定認証：装置メーカーによる消耗品寡占が受託企業の調達コストに与える構造的制約",
+    "kind": "explanation"
+  },
+  {
+    "id": "extra_hospital_210a0e8c5ab6",
+    "category": "hospital",
+    "title": "「キューイング理論（待ち行列理論）」で解く中材のボトルネック：手術終了ピーク時における洗浄機の滞留解消と稼働最適化",
+    "kind": "explanation"
+  },
+  {
+    "id": "extra_hospital_ba0a287fcc0c",
+    "category": "hospital",
+    "title": "「ウェットパック（湿潤積載）」の財務的損失：乾燥不良が引き起こす全量再滅菌コストと受託企業の品質免責境界",
+    "kind": "explanation"
+  },
+  {
+    "id": "extra_hospital_323e8bdf41db",
+    "category": "hospital",
+    "title": "手術器具の「カニバリゼーション（共食い）」と管理破綻：欠品セットへの器材流用が招く追跡不能リスクと受託工数の増大",
+    "kind": "explanation"
+  },
+  {
+    "id": "extra_biography_5ffc4679f2c1",
+    "category": "biography",
+    "title": "シャルル・シャンベランとオートクレーブの開発：細菌学の実験室から現代の滅菌技術を生んだ発想",
+    "kind": "story"
+  },
+  {
+    "id": "extra_biography_46be211ae1d2",
+    "category": "biography",
+    "title": "アーネスト・コドマンと「治療成績追跡システム」：病院の質評価を訴えて学会を追放された外科医の執念",
+    "kind": "story"
+  },
+  {
+    "id": "extra_biography_ae862c8291f2",
+    "category": "biography",
+    "title": "フレデリック・テイラーと「科学的管理法」：作業測定の祖が現場の標準化に挑んだ光と影",
+    "kind": "story"
+  },
+  {
+    "id": "extra_biography_27680a7a744f",
+    "category": "biography",
+    "title": "W・エドワーズ・デミングと品質管理：敗戦後の日本企業を「品質大国」へ導いた統計的アプローチ",
+    "kind": "story"
   }
 ]
