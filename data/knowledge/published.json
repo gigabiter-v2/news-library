@@ -526,5 +526,21 @@
     "title": "「SMED（シングル段取り）」による手術室と中材の同期化：ケースカート供給における段取り時間短縮と受託現場の平準化",
     "uid": "urn:uuid:9092a6bf-84f8-53af-80cc-d619dd12d011",
     "filename": "0000_X4_20261214_extra_business_ff1c0d95e4ab.epub"
+  },
+  {
+    "date": "2026-12-16",
+    "timestamp": "2026-12-16T00:55:32.844521+09:00",
+    "topic_id": "extra_cases_98af52c1ec78",
+    "title": "労働規制の強化と滅菌業務の技術的要件：受託ビジネスにおける運営構造の解析",
+    "uid": "urn:uuid:a65d27a9-44af-5320-b31f-3eb3b2451e6a",
+    "filename": "0000_X4_20261216_extra_cases_98af52c1ec78.epub"
+  },
+  {
+    "date": "2026-12-16",
+    "timestamp": "2026-12-16T00:55:32.931945+09:00",
+    "topic_id": "extra_hospital_5cf4350325f6",
+    "title": "病院建築の動線設計と生産性：中材のゾーニングが受託スタッフの歩行距離と作業効率をどう変えるか",
+    "uid": "urn:uuid:aa70342c-56c6-5133-965e-aedab07797bb",
+    "filename": "0000_X4_20261216_extra_hospital_5cf4350325f6.epub"
   }
 ]
