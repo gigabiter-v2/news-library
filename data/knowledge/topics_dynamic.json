@@ -334,5 +334,29 @@
     "category": "biography",
     "title": "W・エドワーズ・デミングと品質管理：敗戦後の日本企業を「品質大国」へ導いた統計的アプローチ",
     "kind": "story"
+  },
+  {
+    "id": "extra_outsourcing_2f0ac45e8c7e",
+    "category": "outsourcing",
+    "title": "中材受託における「ホールドアップ問題」：専用設備投資が生む契約後の価格交渉リスクと防衛策",
+    "kind": "explanation"
+  },
+  {
+    "id": "extra_outsourcing_e91dafac9679",
+    "category": "outsourcing",
+    "title": "委託先切替の「スイッチング・コスト」：中材ベンダーのリプレイスが招く現場混乱と病院側の囲い込みリスク",
+    "kind": "explanation"
+  },
+  {
+    "id": "extra_outsourcing_2e1d0a3f1cf5",
+    "category": "outsourcing",
+    "title": "「同一労働同一賃金」と委託料改定：受託会社の人件費高騰をめぐる病院側との価格転嫁交渉の実務",
+    "kind": "explanation"
+  },
+  {
+    "id": "extra_outsourcing_8fdcb3f5726e",
+    "category": "outsourcing",
+    "title": "滅菌装置の「従量課金（ペイ・パー・ユース）」モデル：受託現場のオフバランス化と総所有コスト（TCO）の現実",
+    "kind": "explanation"
   }
 ]

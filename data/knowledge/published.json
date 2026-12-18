@@ -558,5 +558,21 @@
     "title": "「インソーシング（内製回帰）」の財務判断：中材外注化の失敗事例から学ぶノウハウ喪失リスクと再直営化のコスト",
     "uid": "urn:uuid:5d76355e-839b-5a01-a1cc-bdbfeba34a74",
     "filename": "0000_X4_20261217_extra_business_42ac42a7bf7d.epub"
+  },
+  {
+    "date": "2026-12-18",
+    "timestamp": "2026-12-18T10:23:40.305084+09:00",
+    "topic_id": "extra_cases_0ec1305de468",
+    "title": "戦後日本の衛生課題から広がった感染対策：サラヤの手洗い石鹸液と衛生ビジネスの歩み",
+    "uid": "urn:uuid:8b5ef956-39e7-5f32-810d-c4f47112df5a",
+    "filename": "0000_X4_20261218_extra_cases_0ec1305de468.epub"
+  },
+  {
+    "date": "2026-12-18",
+    "timestamp": "2026-12-18T10:23:40.474452+09:00",
+    "topic_id": "extra_hospital_210a0e8c5ab6",
+    "title": "キューイング理論（待ち行列理論）で解く中材のボトルネック：手術終了ピーク時における洗浄機の滞留解消と稼働最適化",
+    "uid": "urn:uuid:c113aa52-eafa-5f6c-b069-7d4242335951",
+    "filename": "0000_X4_20261218_extra_hospital_210a0e8c5ab6.epub"
   }
 ]
