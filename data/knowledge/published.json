@@ -574,5 +574,21 @@
     "title": "キューイング理論（待ち行列理論）で解く中材のボトルネック：手術終了ピーク時における洗浄機の滞留解消と稼働最適化",
     "uid": "urn:uuid:c113aa52-eafa-5f6c-b069-7d4242335951",
     "filename": "0000_X4_20261218_extra_hospital_210a0e8c5ab6.epub"
+  },
+  {
+    "date": "2026-12-19",
+    "timestamp": "2026-12-19T10:02:08.551099+09:00",
+    "topic_id": "extra_discovery_ae33a3a6970b",
+    "title": "委託契約におけるモラル・ハザードの防止：器材の雑な扱いを防ぐインセンティブ設計と資産保全の実務",
+    "uid": "urn:uuid:39c99904-18ee-53fb-bea3-f7587825882d",
+    "filename": "0000_X4_20261219_extra_discovery_ae33a3a6970b.epub"
+  },
+  {
+    "date": "2026-12-19",
+    "timestamp": "2026-12-19T10:02:08.685600+09:00",
+    "topic_id": "extra_discovery_689073ded395",
+    "title": "「活動基準原価計算（ABC）」による滅菌コストの可視化：一律単価契約が隠蔽する高難易度器材の赤字構造",
+    "uid": "urn:uuid:6a052469-6508-57b3-a072-6d41c903bb92",
+    "filename": "0000_X4_20261219_extra_discovery_689073ded395.epub"
   }
 ]
