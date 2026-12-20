@@ -358,5 +358,29 @@
     "category": "outsourcing",
     "title": "滅菌装置の「従量課金（ペイ・パー・ユース）」モデル：受託現場のオフバランス化と総所有コスト（TCO）の現実",
     "kind": "explanation"
+  },
+  {
+    "id": "extra_discovery_9d92b136ecde",
+    "category": "discovery",
+    "title": "十二指腸鏡と耐性菌アウトブレイク：複雑機構の内視鏡が露呈させた洗浄限界と受託現場のプロトコル改訂",
+    "kind": "story"
+  },
+  {
+    "id": "extra_discovery_9aa35400761c",
+    "category": "discovery",
+    "title": "リユース医療機器の再製造（R-SUD）：単回使用器具の再利用をめぐる受託事業者の品質保証と病院の導入リスク",
+    "kind": "explanation"
+  },
+  {
+    "id": "extra_discovery_3f13464bc6b2",
+    "category": "discovery",
+    "title": "超音波洗浄における「キャビテーション（空洞現象）」の管理技術：受託現場が直面する音圧不均一と脱気（デガッシング）の実務",
+    "kind": "explanation"
+  },
+  {
+    "id": "extra_discovery_6ac541496144",
+    "category": "discovery",
+    "title": "ロバート・コッホと蒸気滅菌の定量的検証：炭疽菌芽胞の実験から導かれた物理的殺菌パラメータの原点",
+    "kind": "story"
   }
 ]
