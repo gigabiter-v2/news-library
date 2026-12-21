@@ -382,5 +382,29 @@
     "category": "discovery",
     "title": "ロバート・コッホと蒸気滅菌の定量的検証：炭疽菌芽胞の実験から導かれた物理的殺菌パラメータの原点",
     "kind": "story"
+  },
+  {
+    "id": "extra_hospital_e1a97afb5d8b",
+    "category": "hospital",
+    "title": "手術用鋼製器具の「ガルバニック腐食（異種金属接触腐食）」：混載洗浄が招く不可逆的劣化と受託企業の資産保全責任",
+    "kind": "explanation"
+  },
+  {
+    "id": "extra_hospital_2b27e9da1be2",
+    "category": "hospital",
+    "title": "新郷重夫の「ポカヨケ」思想と手術セット組み：治具トレイ導入によるヒューマンエラー排除と受託現場の作業平準化",
+    "kind": "explanation"
+  },
+  {
+    "id": "extra_hospital_019437a9db1d",
+    "category": "hospital",
+    "title": "院内物流「SPD（院内物品物流管理）」と中材業務の統合モデル：受託会社の事業領域拡大に伴う採算性と組織摩擦",
+    "kind": "explanation"
+  },
+  {
+    "id": "extra_hospital_b2b2fd887e8b",
+    "category": "hospital",
+    "title": "熱水消毒における「A0値（エー・ゼロ値）」の定量的管理：ウォッシャーディスインフェクターの検証実務と受託側の品質保証境界",
+    "kind": "explanation"
   }
 ]
