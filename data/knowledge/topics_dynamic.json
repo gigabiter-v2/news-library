@@ -406,5 +406,29 @@
     "category": "hospital",
     "title": "熱水消毒における「A0値（エー・ゼロ値）」の定量的管理：ウォッシャーディスインフェクターの検証実務と受託側の品質保証境界",
     "kind": "explanation"
+  },
+  {
+    "id": "extra_business_b61119301778",
+    "category": "business",
+    "title": "「制約理論（TOC）」と中材の「ドラム・バッファ・ロープ」：洗浄・滅菌装置のキャパシティ制約を基準にした手術室運用の同期化実務",
+    "kind": "explanation"
+  },
+  {
+    "id": "extra_business_434ff81d7e88",
+    "category": "business",
+    "title": "「アンチコモンズの悲劇」と手術器械の囲い込み：診療科ごとの専用器材私有化が招く病院の資産効率悪化と中材の運用摩擦",
+    "kind": "explanation"
+  },
+  {
+    "id": "extra_business_088a28243320",
+    "category": "business",
+    "title": "エチレンオキサイドガス（EOG）の「排ガス規制」と院外滅菌センター：大気環境基準の強化が迫る除害設備投資と受託工場の立地再編",
+    "kind": "explanation"
+  },
+  {
+    "id": "extra_business_d15eee4ee7a1",
+    "category": "business",
+    "title": "ジェームズ・リーズンの「スイスチーズモデル」と滅菌保証：物理的・化学的・生物学的インジケータをすり抜ける組織事故の分析実務",
+    "kind": "explanation"
   }
 ]

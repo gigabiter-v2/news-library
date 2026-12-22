@@ -622,5 +622,21 @@
     "title": "手術用ゴム手袋の誕生とウィリアム・ハルステッドの生涯",
     "uid": "urn:uuid:1df50f19-0b7a-5a00-a9f9-051a0076e023",
     "filename": "0000_X4_20261221_extra_biography_6e599b6b9869.epub"
+  },
+  {
+    "date": "2026-12-22",
+    "timestamp": "2026-12-22T12:07:12.333943+09:00",
+    "topic_id": "extra_biography_46be211ae1d2",
+    "title": "アーネスト・コドマンと「治療成績追跡システム」：病院の質評価を訴えて学会を追放された外科医の執念",
+    "uid": "urn:uuid:0a3ee324-7d82-5a7d-a775-1507b662070f",
+    "filename": "0000_X4_20261222_extra_biography_46be211ae1d2.epub"
+  },
+  {
+    "date": "2026-12-22",
+    "timestamp": "2026-12-22T12:07:12.457472+09:00",
+    "topic_id": "extra_business_503874aa310b",
+    "title": "UHF帯RFIDによる手術器械個体管理の投資対効果：技術的特性と滅菌環境への適合性",
+    "uid": "urn:uuid:1dd2c33d-ec46-5985-9674-e153508b115d",
+    "filename": "0000_X4_20261222_extra_business_503874aa310b.epub"
   }
 ]
