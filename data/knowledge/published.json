@@ -638,5 +638,21 @@
     "title": "UHF帯RFIDによる手術器械個体管理の投資対効果：技術的特性と滅菌環境への適合性",
     "uid": "urn:uuid:1dd2c33d-ec46-5985-9674-e153508b115d",
     "filename": "0000_X4_20261222_extra_business_503874aa310b.epub"
+  },
+  {
+    "date": "2026-12-23",
+    "timestamp": "2026-12-23T10:54:53.069946+09:00",
+    "topic_id": "extra_business_434ff81d7e88",
+    "title": "アンチコモンズの悲劇と医療機器管理：私有化が招く資源の過少利用と運用の摩擦",
+    "uid": "urn:uuid:53127bd8-7e32-5f03-94a8-67376d7af676",
+    "filename": "0000_X4_20261223_extra_business_434ff81d7e88.epub"
+  },
+  {
+    "date": "2026-12-23",
+    "timestamp": "2026-12-23T10:54:53.212590+09:00",
+    "topic_id": "extra_outsourcing_67e2c3438b68",
+    "title": "滅菌技法と包装資材の基礎構造：不織布の製造特性と素材メーカーの供給体制",
+    "uid": "urn:uuid:9441898f-6a07-580a-9374-6527a7c8e733",
+    "filename": "0000_X4_20261223_extra_outsourcing_67e2c3438b68.epub"
   }
 ]
