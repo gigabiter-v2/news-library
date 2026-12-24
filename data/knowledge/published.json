@@ -654,5 +654,21 @@
     "title": "滅菌技法と包装資材の基礎構造：不織布の製造特性と素材メーカーの供給体制",
     "uid": "urn:uuid:9441898f-6a07-580a-9374-6527a7c8e733",
     "filename": "0000_X4_20261223_extra_outsourcing_67e2c3438b68.epub"
+  },
+  {
+    "date": "2026-12-24",
+    "timestamp": "2026-12-24T11:02:25.190248+09:00",
+    "topic_id": "extra_discovery_9aa35400761c",
+    "title": "医療機器の法規制と滅菌および医療材料の適正処理",
+    "uid": "urn:uuid:720f71b7-fa23-5e76-aa30-63fa4e0894e0",
+    "filename": "0000_X4_20261224_extra_discovery_9aa35400761c.epub"
+  },
+  {
+    "date": "2026-12-24",
+    "timestamp": "2026-12-24T11:02:25.288592+09:00",
+    "topic_id": "extra_management_911bf5251bdc",
+    "title": "「ボイラー添加剤」のジレンマ：施設管理部門の防錆対策が招く鋼製小物の変色と受託側の品質責任",
+    "uid": "urn:uuid:dc535847-06b9-5e4a-8145-8a85eae5ba29",
+    "filename": "0000_X4_20261224_extra_management_911bf5251bdc.epub"
   }
 ]
