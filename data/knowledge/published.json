@@ -670,5 +670,21 @@
     "title": "「ボイラー添加剤」のジレンマ：施設管理部門の防錆対策が招く鋼製小物の変色と受託側の品質責任",
     "uid": "urn:uuid:dc535847-06b9-5e4a-8145-8a85eae5ba29",
     "filename": "0000_X4_20261224_extra_management_911bf5251bdc.epub"
+  },
+  {
+    "date": "2026-12-25",
+    "timestamp": "2026-12-25T10:53:02.807890+09:00",
+    "topic_id": "extra_cases_e6912d08d5aa",
+    "title": "ジョン・スノウとロンドン・コレラ流行：地図と統計で感染源を断った近代疫学の歩み",
+    "uid": "urn:uuid:b66de396-5472-56ef-8ed0-ef912f4570db",
+    "filename": "0000_X4_20261225_extra_cases_e6912d08d5aa.epub"
+  },
+  {
+    "date": "2026-12-25",
+    "timestamp": "2026-12-25T10:53:02.930728+09:00",
+    "topic_id": "extra_hospital_323e8bdf41db",
+    "title": "手術医療における滅菌管理の体系と安全性の確保：高度化する手術器材の処理プロセス",
+    "uid": "urn:uuid:7620c633-5235-5892-947f-2010ed18395a",
+    "filename": "0000_X4_20261225_extra_hospital_323e8bdf41db.epub"
   }
 ]
