@@ -686,5 +686,21 @@
     "title": "手術医療における滅菌管理の体系と安全性の確保：高度化する手術器材の処理プロセス",
     "uid": "urn:uuid:7620c633-5235-5892-947f-2010ed18395a",
     "filename": "0000_X4_20261225_extra_hospital_323e8bdf41db.epub"
+  },
+  {
+    "date": "2026-12-26",
+    "timestamp": "2026-12-26T11:05:44.541689+09:00",
+    "topic_id": "extra_management_040e53e8295b",
+    "title": "滅菌装置更新の「リアル・オプション」：不確実な手術件数下での設備投資タイミングと受託契約の期間設計",
+    "uid": "urn:uuid:aaceb9a4-8b06-544d-92b3-e7d8372769b1",
+    "filename": "0000_X4_20261226_extra_management_040e53e8295b.epub"
+  },
+  {
+    "date": "2026-12-26",
+    "timestamp": "2026-12-26T11:05:44.731558+09:00",
+    "topic_id": "extra_outsourcing_2f0ac45e8c7e",
+    "title": "中材受託におけるホールドアップ問題：専用設備投資が生む契約後の価格交渉リスクと防衛策",
+    "uid": "urn:uuid:5c0907c3-273f-56dd-b795-537d289f1826",
+    "filename": "0000_X4_20261226_extra_outsourcing_2f0ac45e8c7e.epub"
   }
 ]
