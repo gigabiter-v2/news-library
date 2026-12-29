@@ -726,5 +726,21 @@
     "title": "科学的管理法の創始と現場の標準化：フレデリック・テイラーの生涯と展開",
     "uid": "urn:uuid:5c3a93fa-8811-5a0f-9bb3-edb1646543f8",
     "filename": "0000_X4_20261228_extra_biography_ae862c8291f2.epub"
+  },
+  {
+    "date": "2026-12-29",
+    "timestamp": "2026-12-29T13:02:46.309737+09:00",
+    "topic_id": "extra_business_b61119301778",
+    "title": "制約理論と医療環境における滅菌・消毒および手術室管理の仕組み",
+    "uid": "urn:uuid:be036e84-e7e1-5768-8b34-5dcd753cc86f",
+    "filename": "0000_X4_20261229_extra_business_b61119301778.epub"
+  },
+  {
+    "date": "2026-12-29",
+    "timestamp": "2026-12-29T13:02:46.427768+09:00",
+    "topic_id": "extra_outsourcing_2e1d0a3f1cf5",
+    "title": "同一労働同一賃金制度の法的枠組みと国際的な展開に関する実務資料",
+    "uid": "urn:uuid:775fb299-928b-58db-87d7-3267e535cf55",
+    "filename": "0000_X4_20261229_extra_outsourcing_2e1d0a3f1cf5.epub"
   }
 ]
