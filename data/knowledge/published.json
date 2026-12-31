@@ -758,5 +758,21 @@
     "title": "「コブラ効果」と中材受託のKPI設計：処理器材数のノルマ主義が招く洗浄不良とインセンティブの逆機能",
     "uid": "urn:uuid:50ad6ea4-c33d-5365-9299-d3c5123ffec2",
     "filename": "0000_X4_20261230_extra_discovery_5e1b9e9a168d.epub"
+  },
+  {
+    "date": "2026-12-31",
+    "timestamp": "2026-12-31T10:59:31.852259+09:00",
+    "topic_id": "extra_outsourcing_8fdcb3f5726e",
+    "title": "滅菌装置の「従量課金（ペイ・パー・ユース）」モデル：受託現場のオフバランス化と総所有コスト（TCO）の現実",
+    "uid": "urn:uuid:386e9f91-6a9d-5fed-8581-21f102909f1a",
+    "filename": "0000_X4_20261231_extra_outsourcing_8fdcb3f5726e.epub"
+  },
+  {
+    "date": "2026-12-31",
+    "timestamp": "2026-12-31T10:59:32.044456+09:00",
+    "topic_id": "extra_cases_4b849c0f2a02",
+    "title": "テルモと国産ディスポーザブル注射器：再滅菌による院内感染リスクを打破した産業史",
+    "uid": "urn:uuid:b587a7f3-6122-5247-a9ab-12dcaa7ccc87",
+    "filename": "0000_X4_20261231_extra_cases_4b849c0f2a02.epub"
   }
 ]
