@@ -454,5 +454,53 @@
     "category": "discovery",
     "title": "カール・ランドシュタイナーとABO式血液型：輸血死の撲滅が大手術と院内安全管理システムを切り拓いた執念",
     "kind": "story"
+  },
+  {
+    "id": "extra_cases_69b7e930ec8f",
+    "category": "cases",
+    "title": "「ゼンメルヴェイスの悲劇」と組織の認知バイアス：正しいエビデンスが現場の行動変容を阻む心理的障壁",
+    "kind": "story"
+  },
+  {
+    "id": "extra_cases_b049db210059",
+    "category": "cases",
+    "title": "中材受託における「エージェンシー問題」：病院と受託会社の利害不一致を解消するモニタリングコストの適正化",
+    "kind": "explanation"
+  },
+  {
+    "id": "extra_cases_cca0b8aba0c6",
+    "category": "cases",
+    "title": "滅菌有効期限と「リバース・ロジスティクス」：期限切れ器材の再処理コストが招く病院経営の隠れた損失",
+    "kind": "explanation"
+  },
+  {
+    "id": "extra_cases_f90a984d72d5",
+    "category": "cases",
+    "title": "「限界効用」で決める手術セットの保有数：器材の追加投資が受託現場の残業代削減に寄与する損益分岐点の見極め",
+    "kind": "explanation"
+  },
+  {
+    "id": "extra_outsourcing_e2183a66b109",
+    "category": "outsourcing",
+    "title": "「勝者の呪い」と公立病院の入札制度：最低価格落札が招く受託企業の経営破綻とサービス品質のトレードオフ",
+    "kind": "explanation"
+  },
+  {
+    "id": "extra_outsourcing_bee3642f2ee7",
+    "category": "outsourcing",
+    "title": "病院と受託会社の「ガラスの壁」：同一労働現場における帰属意識の乖離が招く情報断絶と安全リスク",
+    "kind": "story"
+  },
+  {
+    "id": "extra_outsourcing_bfa41fa6ebc9",
+    "category": "outsourcing",
+    "title": "鋼製小物の「不動態皮膜」と資産価値：化学的再生処理（再不動態化）が病院の器具更新コストを抑制する経済的合理性",
+    "kind": "explanation"
+  },
+  {
+    "id": "extra_outsourcing_85b0b389a637",
+    "category": "outsourcing",
+    "title": "「画像認識AI」による検品自動化の損益分岐点：RFID導入の失敗から学ぶ、中材受託現場のDX投資判断",
+    "kind": "explanation"
   }
 ]
